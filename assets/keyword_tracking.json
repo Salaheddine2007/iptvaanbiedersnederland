@@ -2170,10 +2170,12 @@
       "keyword": "area 51 iptv",
       "volume": 20,
       "kd": 0,
-      "status": "pending",
-      "posted_date": null,
-      "post_id": null,
-      "trunk": "/iptv-aanbieders-nederland/"
+      "status": "published",
+      "posted_date": "2026-11-28",
+      "post_id": "area-51-iptv",
+      "trunk": "/iptv-aanbieders-nederland/",
+      "url": "/blog/area-51-iptv/",
+      "type": "spoke"
     },
     {
       "keyword": "art iptv",
