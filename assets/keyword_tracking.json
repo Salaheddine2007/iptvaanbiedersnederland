@@ -2181,10 +2181,12 @@
       "keyword": "art iptv",
       "volume": 20,
       "kd": 0,
-      "status": "pending",
-      "posted_date": null,
-      "post_id": null,
-      "trunk": "/iptv-aanbieders-nederland/"
+      "status": "published",
+      "posted_date": "2026-11-29",
+      "post_id": "art-iptv",
+      "trunk": "/iptv-aanbieders-nederland/",
+      "url": "/blog/art-iptv/",
+      "type": "spoke"
     },
     {
       "keyword": "asmr iptv",
