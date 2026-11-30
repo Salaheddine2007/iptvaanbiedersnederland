@@ -2214,10 +2214,12 @@
       "keyword": "atlas pro iptv apk",
       "volume": 20,
       "kd": 0,
-      "status": "pending",
-      "posted_date": null,
-      "post_id": null,
-      "trunk": "/iptv-kodi-nederland/"
+      "status": "published",
+      "posted_date": "2026-11-30",
+      "post_id": "atlas-pro-iptv-apk",
+      "trunk": "/iptv-kodi-nederland/",
+      "url": "/blog/atlas-pro-iptv-apk/",
+      "type": "spoke"
     },
     {
       "keyword": "authorization failed for above host iptv smarters lg tv",
