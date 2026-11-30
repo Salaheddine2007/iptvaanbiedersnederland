@@ -2203,10 +2203,12 @@
       "keyword": "asus router iptv",
       "volume": 20,
       "kd": 0,
-      "status": "pending",
-      "posted_date": null,
-      "post_id": null,
-      "trunk": "/iptv-boxen-nederland/"
+      "status": "published",
+      "posted_date": "2026-11-30",
+      "post_id": "asus-router-iptv",
+      "trunk": "/iptv-boxen-nederland/",
+      "url": "/blog/asus-router-iptv/",
+      "type": "spoke"
     },
     {
       "keyword": "atlas pro iptv apk",
