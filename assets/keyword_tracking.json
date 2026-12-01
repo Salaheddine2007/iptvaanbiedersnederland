@@ -2225,10 +2225,12 @@
       "keyword": "authorization failed for above host iptv smarters lg tv",
       "volume": 20,
       "kd": 0,
-      "status": "pending",
-      "posted_date": null,
+      "status": "published",
+      "posted_date": "2026-12-01",
       "post_id": null,
-      "trunk": "/iptv-boxen-nederland/"
+      "trunk": "/iptv-boxen-nederland/",
+      "url": "/blog/authorization-failed-iptv-smarters-lg-tv/",
+      "type": "spoke"
     },
     {
       "keyword": "avis iptv",
