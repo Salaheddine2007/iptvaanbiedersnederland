@@ -2258,10 +2258,12 @@
       "keyword": "bay iptv playlist",
       "volume": 20,
       "kd": 0,
-      "status": "pending",
-      "posted_date": null,
-      "post_id": null,
-      "trunk": "/iptv-kanalen-nederland/"
+      "status": "published",
+      "posted_date": "2026-12-02",
+      "post_id": "bay-iptv-playlist",
+      "trunk": "/iptv-kanalen-nederland/",
+      "url": "/blog/bay-iptv-playlist/",
+      "type": "spoke"
     },
     {
       "keyword": "beast iptv",
