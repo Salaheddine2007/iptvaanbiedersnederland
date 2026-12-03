@@ -2269,10 +2269,12 @@
       "keyword": "beast iptv",
       "volume": 20,
       "kd": 0,
-      "status": "pending",
-      "posted_date": null,
-      "post_id": null,
-      "trunk": "/iptv-aanbieders-nederland/"
+      "status": "published",
+      "posted_date": "2026-12-03",
+      "post_id": "beast-iptv",
+      "trunk": "/iptv-aanbieders-nederland/",
+      "url": "/blog/beast-iptv/",
+      "type": "spoke"
     },
     {
       "keyword": "bedava iptv kanal listesi",
