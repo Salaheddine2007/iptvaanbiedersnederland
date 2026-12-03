@@ -2280,10 +2280,12 @@
       "keyword": "bedava iptv kanal listesi",
       "volume": 20,
       "kd": 0,
-      "status": "pending",
-      "posted_date": null,
-      "post_id": null,
-      "trunk": "/iptv-kanalen-nederland/"
+      "status": "published",
+      "posted_date": "2026-12-03",
+      "post_id": "bedava-iptv-kanal-listesi",
+      "trunk": "/iptv-kanalen-nederland/",
+      "url": "/blog/bedava-iptv-kanal-listesi/",
+      "type": "spoke"
     },
     {
       "keyword": "bedava iptv şifreleri 2024",
