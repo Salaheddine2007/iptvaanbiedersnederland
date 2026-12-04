@@ -2302,10 +2302,12 @@
       "keyword": "bein sport iptv code",
       "volume": 20,
       "kd": 0,
-      "status": "pending",
-      "posted_date": null,
-      "post_id": null,
-      "trunk": "/iptv-kanalen-nederland/"
+      "status": "published",
+      "posted_date": "2026-12-04",
+      "post_id": "bein-sport-iptv-code",
+      "trunk": "/iptv-kanalen-nederland/",
+      "url": "/blog/bein-sport-iptv-code/",
+      "type": "spoke"
     },
     {
       "keyword": "benelux iptv",
