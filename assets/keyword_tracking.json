@@ -2324,10 +2324,12 @@
       "keyword": "best 4k iptv",
       "volume": 20,
       "kd": 0,
-      "status": "pending",
-      "posted_date": null,
-      "post_id": null,
-      "trunk": "/iptv-kanalen-nederland/"
+      "status": "published",
+      "posted_date": "2026-12-05",
+      "post_id": "beste-4k-iptv",
+      "trunk": "/iptv-kanalen-nederland/",
+      "url": "/blog/beste-4k-iptv/",
+      "type": "spoke"
     },
     {
       "keyword": "best android tv iptv app",
