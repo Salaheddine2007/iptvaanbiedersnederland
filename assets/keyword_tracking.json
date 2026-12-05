@@ -2313,10 +2313,12 @@
       "keyword": "benelux iptv",
       "volume": 20,
       "kd": 0,
-      "status": "pending",
-      "posted_date": null,
-      "post_id": null,
-      "trunk": "/iptv-aanbieders-nederland/"
+      "status": "published",
+      "posted_date": "2026-12-05",
+      "post_id": "benelux-iptv",
+      "trunk": "/iptv-aanbieders-nederland/",
+      "url": "/blog/benelux-iptv/",
+      "type": "spoke"
     },
     {
       "keyword": "best 4k iptv",
