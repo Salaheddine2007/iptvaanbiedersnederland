@@ -2346,10 +2346,12 @@
       "keyword": "best apple tv iptv player",
       "volume": 20,
       "kd": 0,
-      "status": "pending",
-      "posted_date": null,
-      "post_id": null,
-      "trunk": "/iptv-boxen-nederland/"
+      "status": "published",
+      "posted_date": "2026-12-06",
+      "post_id": "beste-apple-tv-iptv-player",
+      "trunk": "/iptv-boxen-nederland/",
+      "url": "/blog/beste-apple-tv-iptv-player/",
+      "type": "spoke"
     },
     {
       "keyword": "best dns for iptv",
