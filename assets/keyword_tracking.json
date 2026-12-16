@@ -2544,10 +2544,12 @@
       "keyword": "best iptv app for macbook",
       "volume": 20,
       "kd": 0,
-      "status": "pending",
-      "posted_date": null,
+      "status": "published",
+      "posted_date": "2026-12-16",
       "post_id": null,
-      "trunk": "/iptv-kodi-nederland/"
+      "trunk": "/iptv-kodi-nederland/",
+      "url": "/blog/beste-iptv-app-macbook/",
+      "type": "spoke"
     },
     {
       "keyword": "best iptv app for tizen",
