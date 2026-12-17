@@ -2577,10 +2577,12 @@
       "keyword": "best iptv app lg",
       "volume": 20,
       "kd": 0,
-      "status": "pending",
-      "posted_date": null,
+      "status": "published",
+      "posted_date": "2026-12-17",
       "post_id": null,
-      "trunk": "/iptv-boxen-nederland/"
+      "trunk": "/iptv-boxen-nederland/",
+      "url": "/blog/beste-iptv-app-lg/",
+      "type": "spoke"
     },
     {
       "keyword": "best iptv app macos",
