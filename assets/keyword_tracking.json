@@ -2676,19 +2676,22 @@
       "keyword": "best iptv for porn",
       "volume": 20,
       "kd": 0,
-      "status": "pending",
-      "posted_date": null,
+      "status": "skipped",
+      "posted_date": "2026-12-26",
       "post_id": null,
-      "trunk": "/iptv-aanbieders-nederland/"
+      "trunk": "/iptv-aanbieders-nederland/",
+      "note": "Skipped: adult-content keyword, not appropriate to target with SEO content."
     },
     {
       "keyword": "best iptv for sports",
       "volume": 20,
       "kd": 0,
-      "status": "pending",
-      "posted_date": null,
+      "status": "published",
+      "posted_date": "2026-12-26",
       "post_id": null,
-      "trunk": "/iptv-kanalen-nederland/"
+      "trunk": "/iptv-kanalen-nederland/",
+      "url": "/blog/beste-iptv-sportkanalen/",
+      "type": "spoke"
     },
     {
       "keyword": "best iptv free app",
