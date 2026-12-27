@@ -2697,19 +2697,25 @@
       "keyword": "best iptv free app",
       "volume": 20,
       "kd": 0,
-      "status": "pending",
-      "posted_date": null,
+      "status": "published",
+      "posted_date": "2026-12-27",
       "post_id": null,
-      "trunk": "/iptv-kodi-nederland/"
+      "trunk": "/iptv-kodi-nederland/",
+      "url": "/blog/beste-gratis-iptv-app/",
+      "type": "spoke",
+      "merged_into": "/blog/beste-gratis-iptv-app/",
+      "note": "Near-duplicate (word order) of already-published \"best iptv app free\"; merged into existing article instead of creating a competing duplicate page."
     },
     {
       "keyword": "best iptv in usa",
       "volume": 20,
       "kd": 0,
-      "status": "pending",
-      "posted_date": null,
-      "post_id": null,
-      "trunk": "/iptv-aanbieders-nederland/"
+      "status": "published",
+      "posted_date": "2026-12-27",
+      "post_id": "beste-iptv-in-de-vs",
+      "trunk": "/iptv-aanbieders-nederland/",
+      "url": "/blog/beste-iptv-in-de-vs/",
+      "type": "spoke"
     },
     {
       "keyword": "best iptv lg tv",
