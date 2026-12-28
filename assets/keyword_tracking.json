@@ -2721,28 +2721,38 @@
       "keyword": "best iptv lg tv",
       "volume": 20,
       "kd": 0,
-      "status": "pending",
-      "posted_date": null,
+      "status": "published",
+      "posted_date": "2026-12-28",
       "post_id": null,
-      "trunk": "/iptv-boxen-nederland/"
+      "trunk": "/iptv-boxen-nederland/",
+      "url": "/blog/iptv-op-lg-tv/",
+      "type": "spoke",
+      "merged_into": "/blog/iptv-op-lg-tv/",
+      "note": "Near-duplicate of already-published LG TV installation guide; merged into existing article instead of creating a competing duplicate page."
     },
     {
       "keyword": "best iptv nederland reddit",
       "volume": 20,
       "kd": 0,
-      "status": "pending",
-      "posted_date": null,
+      "status": "published",
+      "posted_date": "2026-12-28",
       "post_id": null,
-      "trunk": "/iptv-aanbieders-nederland/"
+      "trunk": "/iptv-aanbieders-nederland/",
+      "url": "/blog/beste-iptv-reddit-ervaringen/",
+      "type": "spoke",
+      "merged_into": "/blog/beste-iptv-reddit-ervaringen/",
+      "note": "Near-duplicate of already-published IPTV Reddit ervaringen article (covers NL and EU users); merged instead of creating a competing duplicate page."
     },
     {
       "keyword": "best iptv panel",
       "volume": 20,
       "kd": 0,
-      "status": "pending",
-      "posted_date": null,
-      "post_id": null,
-      "trunk": "/iptv-kodi-nederland/"
+      "status": "published",
+      "posted_date": "2026-12-28",
+      "post_id": "beste-iptv-panel",
+      "trunk": "/iptv-kodi-nederland/",
+      "url": "/blog/beste-iptv-panel/",
+      "type": "spoke"
     },
     {
       "keyword": "best iptv player android tv box",
