@@ -2780,27 +2780,37 @@
       "keyword": "best iptv player for android tv box",
       "volume": 20,
       "kd": 0,
-      "status": "pending",
-      "posted_date": null,
+      "status": "published",
+      "posted_date": "2026-12-31",
       "post_id": null,
-      "trunk": "/iptv-boxen-nederland/"
+      "trunk": "/iptv-boxen-nederland/",
+      "url": "/blog/beste-iptv-speler-android-tv-box/",
+      "type": "spoke",
+      "merged_into": "/blog/beste-iptv-speler-android-tv-box/",
+      "note": "Near-duplicate of already-published 'best iptv player android tv box' guide; merged into existing article instead of creating a competing duplicate page."
     },
     {
       "keyword": "best iptv player for lg",
       "volume": 20,
       "kd": 0,
-      "status": "pending",
-      "posted_date": null,
+      "status": "published",
+      "posted_date": "2026-12-31",
       "post_id": null,
-      "trunk": "/iptv-boxen-nederland/"
+      "trunk": "/iptv-boxen-nederland/",
+      "url": "/blog/beste-iptv-app-lg/",
+      "type": "spoke",
+      "merged_into": "/blog/beste-iptv-app-lg/",
+      "note": "Near-duplicate of already-published 'best iptv app lg' guide; merged into existing article instead of creating a competing duplicate page."
     },
     {
       "keyword": "best iptv player for samsung tv",
       "volume": 20,
       "kd": 0,
-      "status": "pending",
-      "posted_date": null,
-      "post_id": null,
+      "status": "published",
+      "posted_date": "2026-12-31",
+      "post_id": "beste-iptv-speler-samsung-tv",
+      "url": "/blog/beste-iptv-speler-samsung-tv/",
+      "type": "spoke",
       "trunk": "/iptv-boxen-nederland/"
     },
     {
