@@ -42833,10 +42833,13 @@
     },
     {
       "keyword": "iptv amiko",
-      "status": "pending",
-      "url": null,
+      "status": "published",
+      "url": "/blog/amiko-iptv/",
       "type": "spoke",
-      "trunk": "/iptv-boxen-nederland/"
+      "trunk": "/iptv-boxen-nederland/",
+      "posted_date": "2027-01-02",
+      "merged_into": "/blog/amiko-iptv/",
+      "note": "Near-duplicate of already-published 'amiko iptv' guide; merged into existing article instead of creating a competing duplicate page."
     },
     {
       "keyword": "iptv android app",
@@ -42847,10 +42850,11 @@
     },
     {
       "keyword": "iptv belgie",
-      "status": "pending",
-      "url": null,
+      "status": "published",
+      "url": "/blog/iptv-belgie/",
       "type": "spoke",
-      "trunk": "/iptv-aanbieders-nederland/"
+      "trunk": "/iptv-aanbieders-nederland/",
+      "posted_date": "2027-01-02"
     },
     {
       "keyword": "iptv belgium",
